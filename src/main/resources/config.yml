@@ -1,0 +1,134 @@
+category-menu:
+  title: "§8Скупщик — Категории"
+  size: 27
+
+item-menu:
+  title: "§8Скупщик — %category%"
+  size: 54
+  back-slot: 49
+  prev-slot: 45
+  next-slot: 48
+  page-info-slot: 53
+
+categories:
+  ores:
+    slot: 10
+    title: "Руды и минералы"
+    icon: DIAMOND
+    display-name: "§bРуды и минералы"
+    items:
+      10: { material: DIAMOND,         price: 500.0, display-name: "§fАлмаз" }
+      11: { material: IRON_INGOT,      price: 80.0,  display-name: "§fЖелезный слиток" }
+      12: { material: GOLD_INGOT,      price: 120.0, display-name: "§fЗолотой слиток" }
+      13: { material: ANCIENT_DEBRIS,  price: 800.0, display-name: "§fДревние обломки" }
+      14: { material: COAL,            price: 15.0,  display-name: "§fУголь" }
+      15: { material: REDSTONE,        price: 20.0,  display-name: "§fРедстоун" }
+      16: { material: LAPIS_LAZULI,    price: 25.0,  display-name: "§fЛазурит" }
+      17: { material: EMERALD,         price: 300.0, display-name: "§fИзумруд" }
+      18: { material: COPPER_INGOT,    price: 10.0,  display-name: "§fМедный слиток" }
+
+  farming:
+    slot: 12
+    title: "Сельское хозяйство"
+    icon: WHEAT
+    display-name: "§aСельское хозяйство"
+    items:
+      10:  { material: WHEAT,          price: 5.0,   display-name: "§fПшеница" }
+      11:  { material: CARROT,         price: 4.0,   display-name: "§fМорковь" }
+      12:  { material: POTATO,         price: 4.0,   display-name: "§fКартофель" }
+      13:  { material: BEETROOT,       price: 6.0,   display-name: "§fСвёкла" }
+      14:  { material: SUGAR_CANE,     price: 8.0,   display-name: "§fСахарный тростник" }
+      15:  { material: PUMPKIN,        price: 12.0,  display-name: "§fТыква" }
+      16:  { material: MELON_SLICE,    price: 10.0,  display-name: "§fЛомтик арбуза" }
+      17:  { material: COCOA_BEANS,    price: 15.0,  display-name: "§fКакао-бобы" }
+      18:  { material: SWEET_BERRIES,  price: 12.0,  display-name: "§fСладкие ягоды" }
+      19:  { material: NETHER_WART,    price: 20.0,  display-name: "§fНезерский нарост" }
+      20:  { material: BAMBOO,         price: 3.0,   display-name: "§fБамбук" }
+      21:  { material: CACTUS,         price: 8.0,   display-name: "§fКактус" }
+      22:  { material: KELP,           price: 6.0,   display-name: "§fВодоросли" }
+      23:  { material: GLOW_BERRIES,   price: 15.0,  display-name: "§fСветящиеся ягоды" }
+      24:  { material: BROWN_MUSHROOM, price: 10.0,  display-name: "§fКоричневый гриб" }
+      25:  { material: RED_MUSHROOM,   price: 10.0,  display-name: "§fКрасный гриб" }
+      26:  { material: CRIMSON_FUNGUS, price: 12.0,  display-name: "§fБагровый гриб" }
+      27:  { material: WARPED_FUNGUS,  price: 12.0,  display-name: "§fИскажённый гриб" }
+      28:  { material: BEEF,           price: 12.0,  display-name: "§fСырая говядина" }
+      29:  { material: PORKCHOP,       price: 12.0,  display-name: "§fСырая свинина" }
+      30:  { material: MUTTON,         price: 12.0,  display-name: "§fБаранина" }
+      31:  { material: CHICKEN,        price: 8.0,   display-name: "§fСырая курица" }
+      32:  { material: RABBIT,         price: 10.0,  display-name: "§fКроличье мясо" }
+      33:  { material: LEATHER,        price: 10.0,  display-name: "§fКожа" }
+      34:  { material: WHITE_WOOL,     price: 8.0,   display-name: "§fШерсть" }
+      35:  { material: FEATHER,        price: 6.0,   display-name: "§fПеро" }
+      36:  { material: RABBIT_HIDE,    price: 10.0,  display-name: "§fКроличья шкура" }
+      37:  { material: RABBIT_FOOT,    price: 40.0,  display-name: "§fКроличья лапка" }
+      38:  { material: COD,            price: 8.0,   display-name: "§fТреска" }
+      39:  { material: SALMON,         price: 8.0,   display-name: "§fЛосось" }
+      40:  { material: PUFFERFISH,     price: 15.0,  display-name: "§fРыба-ёж" }
+      41:  { material: TROPICAL_FISH,  price: 15.0,  display-name: "§fТропическая рыба" }
+      42:  { material: INK_SAC,        price: 10.0,  display-name: "§fЧернильный мешок" }
+      43:  { material: GLOW_INK_SAC,   price: 15.0,  display-name: "§fСветящийся чернильный мешок" }
+
+  undead_loot:
+    slot: 14
+    title: "Лут с нежити"
+    icon: ROTTEN_FLESH
+    display-name: "§cЛут с нежити"
+    items:
+      10: { material: ROTTEN_FLESH,        price: 3.0,    display-name: "§fГнилая плоть" }
+      11: { material: BONE,                price: 10.0,   display-name: "§fКость" }
+      12: { material: ARROW,               price: 8.0,    display-name: "§fСтрела" }
+      13: { material: STRING,              price: 8.0,    display-name: "§fНить" }
+      14: { material: SPIDER_EYE,          price: 6.0,    display-name: "§fПаучий глаз" }
+      15: { material: GUNPOWDER,           price: 30.0,   display-name: "§fПорох" }
+      16: { material: ENDER_PEARL,         price: 200.0,  display-name: "§fЖемчуг Края" }
+      17: { material: BLAZE_ROD,           price: 300.0,  display-name: "§fОгненный стержень" }
+      18: { material: GHAST_TEAR,          price: 120.0,  display-name: "§fСлеза гаста" }
+      19: { material: MAGMA_CREAM,         price: 80.0,   display-name: "§fМагмовый крем" }
+      20: { material: SLIME_BALL,          price: 50.0,   display-name: "§fСлизистый шар" }
+      21: { material: PHANTOM_MEMBRANE,    price: 100.0,  display-name: "§fМембрана фантома" }
+      22: { material: SHULKER_SHELL,       price: 800.0,  display-name: "§fПанцирь шалкера" }
+      23: { material: WITHER_SKELETON_SKULL, price: 1500.0, display-name: "§fЧереп визер-скелета" }
+      24: { material: ZOMBIE_HEAD,         price: 1000.0, display-name: "§fГолова зомби" }
+      25: { material: SKELETON_SKULL,      price: 1000.0, display-name: "§fЧереп скелета" }
+      26: { material: WITHER_ROSE,         price: 200.0,  display-name: "§fРоза визера" }
+      27: { material: GOLD_NUGGET,         price: 5.0,    display-name: "§fЗолотой самородок" }
+      28: { material: GOLD_INGOT,          price: 120.0,  display-name: "§fЗолотой слиток" }
+      29: { material: COPPER_INGOT,        price: 10.0,   display-name: "§fМедный слиток" }
+      30: { material: NAUTILUS_SHELL,      price: 150.0,  display-name: "§fРаковина наутилуса" }
+      31: { material: BREEZE_ROD,          price: 250.0,  display-name: "§fСтержень бриза" }
+      32: { material: TOTEM_OF_UNDYING,    price: 2000.0, display-name: "§fТотем бессмертия" }
+      33: { material: EMERALD,             price: 300.0,  display-name: "§fИзумруд" }
+      34: { material: SNOWBALL,            price: 3.0,    display-name: "§fСнежок" }
+
+  blocks:
+    slot: 16
+    title: "Основные блоки"
+    icon: STONE
+    display-name: "§7Основные блоки"
+    items:
+      10: { material: DIRT,              price: 1.0,  display-name: "§fЗемля" }
+      11: { material: COBBLESTONE,       price: 1.0,  display-name: "§fБулыжник" }
+      12: { material: SAND,              price: 2.0,  display-name: "§fПесок" }
+      13: { material: GRAVEL,            price: 2.0,  display-name: "§fГравий" }
+      14: { material: STONE,             price: 2.0,  display-name: "§fКамень" }
+      15: { material: OAK_LOG,           price: 5.0,  display-name: "§fДубовое бревно" }
+      16: { material: OAK_PLANKS,        price: 4.0,  display-name: "§fДубовые доски" }
+      17: { material: GLASS,             price: 6.0,  display-name: "§fСтекло" }
+      18: { material: CLAY,              price: 8.0,  display-name: "§fГлина" }
+      19: { material: TERRACOTTA,        price: 6.0,  display-name: "§fТерракота" }
+      20: { material: BRICK,             price: 10.0, display-name: "§fКирпич" }
+      21: { material: STONE_BRICKS,      price: 8.0,  display-name: "§fКаменный кирпич" }
+      22: { material: DEEPSLATE,         price: 3.0,  display-name: "§fГлубинный сланец" }
+      23: { material: COBBLED_DEEPSLATE, price: 3.0,  display-name: "§fБулыжный глубинный сланец" }
+      24: { material: GRANITE,           price: 4.0,  display-name: "§fГранит" }
+      25: { material: DIORITE,           price: 4.0,  display-name: "§fДиорит" }
+      26: { material: ANDESITE,          price: 4.0,  display-name: "§fАндезит" }
+      27: { material: OBSIDIAN,          price: 80.0, display-name: "§fОбсидиан" }
+      28: { material: NETHERRACK,        price: 2.0,  display-name: "§fНезерак" }
+      29: { material: SOUL_SAND,         price: 6.0,  display-name: "§fПесок душ" }
+      30: { material: BASALT,            price: 4.0,  display-name: "§fБазальт" }
+      31: { material: BLACKSTONE,        price: 5.0,  display-name: "§fЧёрный камень" }
+      32: { material: END_STONE,         price: 15.0, display-name: "§fКамень Края" }
+      33: { material: PRISMARINE,        price: 25.0, display-name: "§fПризмарин" }
+      34: { material: SEA_LANTERN,       price: 60.0, display-name: "§fМорской фонарь" }
+      35: { material: GLOWSTONE,         price: 40.0, display-name: "§fСветокамень" }
